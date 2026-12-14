@@ -1,0 +1,17 @@
+{
+    "features": [
+        "historical_payments",
+        "historical_late_pct",
+        "historical_unpaid_pct"
+    ],
+    "means": {
+        "historical_payments": 28.521084337349397,
+        "historical_late_pct": 11.817930271084338,
+        "historical_unpaid_pct": 2.9614584337349394
+    },
+    "standard_deviations": {
+        "historical_payments": 2.8743005485664894,
+        "historical_late_pct": 6.117261485897075,
+        "historical_unpaid_pct": 3.0999062474291956
+    }
+}

@@ -1,0 +1,55 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Confidential environment files
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+.pgpass
+pgpass.conf
+*.pem
+*.key
+
+# Database backups
+*.backup
+*.dump
+*.bak
+sql/private_credit_intelligence_backup*
+
+# Project backup archives
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+
+# Power BI temporary files
+*.pbix.lock
+*.pbit.lock
+*.abf
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Log files
+*.log
+# Original private Power BI report
+powerbi/Private Credit & Portfolio Risk Intelligence.pbix
+python/MODEL_VALIDATION.md

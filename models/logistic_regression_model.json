@@ -1,0 +1,23 @@
+{
+    "model_type": "Logistic Regression",
+    "implementation": "NumPy Gradient Descent",
+    "features": [
+        "historical_payments",
+        "historical_late_pct",
+        "historical_unpaid_pct"
+    ],
+    "weights": [
+        -0.0551683758214875,
+        0.18268568516166994,
+        0.018366683036739207
+    ],
+    "bias": -2.2181691425271013,
+    "learning_rate": 0.05,
+    "iterations": 5000,
+    "regularisation": 0.01,
+    "training_records": 664,
+    "initial_loss": 0.3237573244218829,
+    "final_loss": 0.32195507419588737,
+    "target": "missed_payment_target",
+    "prediction_horizon": "Three Months"
+}

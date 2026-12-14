@@ -1,0 +1,4 @@
+monitoring_priority,total_loans,total_exposure,expected_credit_loss
+Critical,243,742202888.9200001,62636162.970000006
+Elevated,295,829914553.2299999,24349172.930000003
+Review,20,70690933.09,546817.58

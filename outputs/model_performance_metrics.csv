@@ -1,0 +1,16 @@
+metric,value
+testing_records,171.0
+classification_threshold,0.5
+accuracy,0.935672514619883
+precision,0.0
+recall,0.0
+specificity,1.0
+f1_score,0.0
+balanced_accuracy,0.5
+roc_auc,0.4900568181818182
+brier_score,0.062081768942805315
+baseline_accuracy,0.935672514619883
+true_positives,0.0
+true_negatives,160.0
+false_positives,0.0
+false_negatives,11.0
