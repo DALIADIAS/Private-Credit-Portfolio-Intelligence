@@ -1,7 +1,6 @@
 \# Private Credit \& Portfolio Risk Intelligence
 
 
-
 \### Financial Analytics | Private Credit | Portfolio Risk | Economic Stress Testing | Predictive Modelling | Business Intelligence
 
 
