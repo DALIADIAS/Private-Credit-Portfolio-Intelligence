@@ -1,7 +1,6 @@
 # Credit Risk Methodology — Private Credit & Portfolio Risk Intelligence
 
 ## 1. Methodology Overview
-
 This project implements a simplified private credit risk assessment framework to evaluate financial exposure, expected credit losses, borrower concentration, capital recovery and credit monitoring priorities.
 
 Financial calculations are implemented across PostgreSQL, Python and Power BI to support consistency, transparency and analytical reproducibility.
