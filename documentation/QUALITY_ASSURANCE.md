@@ -347,7 +347,7 @@ The following activities have not yet been completed:
 | Full Independent Workflow Execution | Not Tested |
 | Cross-Computer Power BI Refresh | Not Tested |
 | Comprehensive Source Code Audit | Incomplete |
-| Repository-Wide Secret Scan | Pending |
+| Repository-Wide Secret Scan | Completed - No Secrets Detected by Gitleaks |
 | Public Repository Publication Review | Pending |
 | Real-World Model Validation | Not Performed |
 | Production Deployment Certification | Not Applicable |
@@ -375,3 +375,65 @@ The validation procedures demonstrate internal analytical consistency rather tha
 The project does not establish compliance with regulatory accounting standards, institutional risk policies or production model governance requirements.
 
 The findings must not be used for operational credit approval, live investment decisions, regulatory reporting or automated borrower classification.
+
+
+## 21. Final Repository Security and Publication Review
+
+**Review Date:** 15 December 2026
+
+### 21.1 Automated Secret Detection
+
+The Git repository was scanned using Gitleaks version 8.30.1 across the available Git commit history.
+
+| Security Metric | Result |
+|---|---|
+| Commits Scanned | 7 |
+| Data Scanned | Approximately 1.70 MB |
+| Detected Secrets | 0 |
+| Scan Duration | 507 milliseconds |
+| Exit Code | 0 |
+| Scan Status | PASS |
+
+### 21.2 Confidentiality and Privacy Verification
+
+| Verification Activity | Result |
+|---|---|
+| Restricted Filename Inspection | PASS |
+| Interactive Database Password Handling | PASS |
+| Historical Python Version Inspection | PASS |
+| Git Author Email Privacy | PASS |
+| Git Committer Email Privacy | PASS |
+| Power BI Data Source Configuration | PASS |
+| Generic ProjectFolder Parameter | PASS |
+| Parameterised Power Query Source Paths | PASS |
+| Automated Git History Secret Scan | PASS |
+| Accessible PBIX Metadata Inspection | PASS |
+| Complete Compressed Semantic Model Inspection | Not Completed |
+
+### 21.3 Power BI Distribution Verification
+
+The public preparation Power BI report was successfully downloaded from GitHub and opened in Power BI Desktop.
+
+Executive Overview and Model Validation metrics were verified against the established reference results.
+
+Interactive sector filtering was successfully tested.
+
+These tests were performed within the existing development environment.
+
+Independent cross-computer compatibility remains unverified.
+
+### 21.4 Security Assessment Limitations
+
+Automated secret detection does not guarantee the absence of all confidential information.
+
+Accessible Power BI metadata was reviewed, but the proprietary compressed semantic model could not be fully inspected.
+
+A comprehensive independent source code and security audit has not been performed.
+
+### 21.5 Portfolio Publication Assessment
+
+The project has completed the documented practical security and distribution checks.
+
+The project is intended exclusively for educational and professional portfolio demonstration using synthetic financial data.
+
+It is not certified for production deployment, regulatory reporting or operational investment decision-making.
