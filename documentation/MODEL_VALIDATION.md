@@ -1,5 +1,4 @@
 # Predictive Model Validation — Private Credit & Portfolio Risk Intelligence
-
 ## 1. Executive Summary
 
 This project implements an exploratory logistic regression model to investigate whether historical borrower repayment behaviour can predict future missed payments within a simulated private credit portfolio.
